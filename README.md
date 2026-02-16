@@ -50,4 +50,5 @@ Check out the `docs/` directory for:
 - [Hosting Guide](docs/hosting_guide.md): Setting up your Windows VM/PC as a host.
 
 ## 📄 License
-MIT License. Created with ❤️ for cloud gaming enthusiasts.
+Open Source
+
